@@ -2,7 +2,7 @@
   "name": "가계부",
   "short_name": "가계부",
   "description": "월 지출 관리 및 적금 목표 가계부",
-  "start_url": "./가계부.html",
+  "start_url": "/review/가계부.html",
   "display": "standalone",
   "background_color": "#f5f4f0",
   "theme_color": "#3a5a3a",
